@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" fill="none">
+  <defs>
+    <linearGradient id="background" x1="74" y1="25" x2="907" y2="471" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081426"/>
+      <stop offset=".58" stop-color="#101D3A"/>
+      <stop offset="1" stop-color="#201644"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="232" y1="98" x2="774" y2="382" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset=".52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="172" y1="113" x2="803" y2="391" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172943" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#10192F" stop-opacity=".92"/>
+    </linearGradient>
+    <filter id="glow" x="257" y="156" width="465" height="319" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h960v480H0z"/>
+  <circle cx="756" cy="85" r="132" fill="#563CBE" fill-opacity=".16"/>
+  <circle cx="152" cy="430" r="170" fill="#087EA5" fill-opacity=".14"/>
+  <path d="M0 386c157-70 258-51 402 0s299 58 558-49v143H0V386Z" fill="#08101E" fill-opacity=".45"/>
+  <rect x="105" y="54" width="750" height="372" rx="26" fill="url(#panel)" stroke="#82BFFF" stroke-opacity=".22"/>
+  <path d="M105 114h750" stroke="#7186A8" stroke-opacity=".22"/>
+  <circle cx="145" cy="84" r="7" fill="#22D3EE"/>
+  <circle cx="169" cy="84" r="7" fill="#8B5CF6"/>
+  <circle cx="193" cy="84" r="7" fill="#536782"/>
+  <text x="231" y="91" fill="#B9C9E2" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">CAMPUS • DIGITAL SERVICES</text>
+  <rect x="151" y="150" width="278" height="226" rx="18" fill="#0C172A" stroke="#637997" stroke-opacity=".28"/>
+  <text x="177" y="188" fill="#F2F7FF" font-family="Arial,sans-serif" font-size="20" font-weight="600">Permission request</text>
+  <text x="177" y="215" fill="#8EA2BF" font-family="Arial,sans-serif" font-size="13">STUDENT • 10:42 AM</text>
+  <rect x="177" y="240" width="218" height="38" rx="9" fill="#182740"/>
+  <circle cx="195" cy="259" r="6" fill="#22D3EE"/>
+  <path d="M211 259h119" stroke="#93A7C4" stroke-opacity=".72" stroke-width="5" stroke-linecap="round"/>
+  <rect x="177" y="291" width="218" height="38" rx="9" fill="#182740"/>
+  <circle cx="195" cy="310" r="6" fill="#A78BFA"/>
+  <path d="M211 310h91" stroke="#93A7C4" stroke-opacity=".58" stroke-width="5" stroke-linecap="round"/>
+  <path d="M460 264h70" stroke="url(#accent)" stroke-width="2" stroke-dasharray="5 7"/>
+  <circle cx="458" cy="264" r="5" fill="#22D3EE"/>
+  <circle cx="531" cy="264" r="5" fill="#A78BFA"/>
+  <circle cx="489" cy="264" r="44" fill="#23BDEB" fill-opacity=".34" filter="url(#glow)"/>
+  <rect x="548" y="150" width="264" height="226" rx="18" fill="#111E35" stroke="url(#accent)" stroke-opacity=".52"/>
+  <rect x="574" y="177" width="64" height="64" rx="18" fill="#143553"/>
+  <path d="m594 208 11 11 22-25" stroke="#65E6FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="574" y="278" fill="#F2F7FF" font-family="Arial,sans-serif" font-size="20" font-weight="600">Approval flow</text>
+  <text x="574" y="304" fill="#91A7C5" font-family="Arial,sans-serif" font-size="14">Clear • Simple • Digital</text>
+  <rect x="574" y="327" width="142" height="28" rx="14" fill="#103B4A"/>
+  <circle cx="591" cy="341" r="4" fill="#5EEAD4"/>
+  <text x="603" y="345" fill="#9DF3E4" font-family="Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="1">READY FOR REVIEW</text>
+</svg>

@@ -1,0 +1,194 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --color-ink: #05070f;
+  --color-navy: #0a1024;
+  --color-navy-2: #0f1830;
+  --color-violet: #8b5cf6;
+  --color-sky: #3b82f6;
+  --color-aqua: #22d3ee;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ink);
+  color: #cbd5e1;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.scroll-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 70;
+  height: 2px;
+  transform-origin: left center;
+  pointer-events: none;
+  background: linear-gradient(90deg, #8b5cf6, #3b82f6 55%, #22d3ee);
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.45);
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.4);
+  color: #fff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#8b5cf6, #22d3ee);
+  border-radius: 10px;
+}
+
+/* Reusable utilities */
+@utility glass {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+@utility text-gradient {
+  background: linear-gradient(90deg, #a78bfa 0%, #60a5fa 50%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility bg-gradient-brand {
+  background: linear-gradient(120deg, #8b5cf6 0%, #3b82f6 55%, #22d3ee 100%);
+}
+
+/* Ambient page background */
+.page-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(60rem 40rem at 85% -10%, rgba(139, 92, 246, 0.16), transparent 60%),
+    radial-gradient(50rem 40rem at -10% 30%, rgba(59, 130, 246, 0.12), transparent 60%),
+    radial-gradient(45rem 35rem at 70% 95%, rgba(34, 211, 238, 0.09), transparent 60%),
+    linear-gradient(180deg, #05070f 0%, #0a1024 100%);
+}
+
+.atmosphere-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0.76;
+}
+
+.atmosphere-canvas::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(5, 7, 15, 0.42), transparent 68%),
+    linear-gradient(180deg, rgba(5, 7, 15, 0.05), rgba(5, 7, 15, 0.24));
+}
+
+.featured-project-card {
+  border-color: rgba(96, 165, 250, 0.2);
+  background:
+    linear-gradient(145deg, rgba(34, 211, 238, 0.035), rgba(139, 92, 246, 0.06)),
+    rgba(7, 10, 22, 0.95);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.project-card {
+  background: rgba(7, 10, 22, 0.92);
+}
+
+.project-card:hover {
+  background: rgba(7, 10, 22, 0.96);
+}
+
+.project-action-button {
+  min-width: 0;
+}
+
+.featured-project-card:hover {
+  border-color: rgba(34, 211, 238, 0.48);
+  background:
+    linear-gradient(145deg, rgba(34, 211, 238, 0.045), rgba(139, 92, 246, 0.075)),
+    rgba(7, 10, 22, 0.96);
+  box-shadow:
+    0 18px 55px rgba(59, 130, 246, 0.13),
+    0 0 35px rgba(139, 92, 246, 0.12);
+}
+
+.page-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 50% 20%, #000 20%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 20%, #000 20%, transparent 75%);
+}
+
+/* Glowing rotating ring around the photo */
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.ring-spin {
+  animation: spin-slow 9s linear infinite;
+}
+
+@media (max-width: 700px) {
+  .atmosphere-canvas {
+    opacity: 0.42;
+  }
+
+  .atmosphere-canvas::after {
+    background:
+      linear-gradient(90deg, rgba(5, 7, 15, 0.28), transparent 88%),
+      linear-gradient(180deg, rgba(5, 7, 15, 0.16), rgba(5, 7, 15, 0.5));
+  }
+}
+
+@media (max-width: 639px) {
+  .project-actions {
+    gap: 0.5rem;
+  }
+
+  .project-action-button {
+    width: auto;
+    flex: 1 1 calc(50% - 0.25rem);
+    padding-right: 0.5rem;
+    padding-left: 0.5rem;
+    gap: 0.35rem;
+    font-size: 0.625rem;
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ring-spin {
+    animation: none;
+  }
+}
