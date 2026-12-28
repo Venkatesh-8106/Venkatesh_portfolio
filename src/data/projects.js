@@ -53,8 +53,8 @@ export const projects = [
       'Data visualization',
     ],
     tech: ['Python', 'Flask', 'HTML', 'CSS', 'MongoDB', 'Machine Learning'],
-    github: '', // e.g. 'https://github.com/Venkatesh-8106/crop-production-system'
-    demo: '', // e.g. 'https://your-live-demo-url.com'
+    github: 'https://github.com/Venkatesh-8106/crop-production.git',
+    demo: '', // Crop Production deployment URL
   },
   {
     id: 'weather-app',
@@ -62,15 +62,28 @@ export const projects = [
     icon: 'cloud',
     gradient: 'from-sky-500/30 via-blue-500/20 to-violet-600/30',
     description:
-      'Created a Python Flask web application that fetches real-time weather information using the OpenWeather API.',
+      'Built a responsive weather dashboard with a Java and Spring Boot backend, interactive forecasts, maps, location search, and weather data from Open-Meteo with optional OpenWeatherMap support.',
     features: [
       'Real-time weather information',
       'Weather data parsing',
       'Error handling',
       'Responsive interface',
     ],
-    tech: ['Python', 'Flask', 'OpenWeather API', 'JSON'],
-    github: '',
-    demo: '',
+    tech: [
+      'Java 17',
+      'Spring Boot',
+      'Maven',
+      'HTML5',
+      'CSS3',
+      'JavaScript',
+      'Open-Meteo',
+      'OpenWeatherMap',
+      'Leaflet.js',
+      'OpenStreetMap',
+      'Geolocation API',
+      'GeoNames',
+    ],
+    github: 'https://github.com/Venkatesh-8106/weather-report.git',
+    demo: 'https://atmosvanta.vercel.app/',
   },
 ]
