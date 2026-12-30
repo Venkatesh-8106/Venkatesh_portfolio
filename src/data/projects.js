@@ -58,16 +58,18 @@ export const projects = [
   },
   {
     id: 'weather-app',
-    title: 'Weather Application',
+    title: 'SkyCast – Weather Application',
     icon: 'cloud',
+    category: 'Progressive Web App',
     gradient: 'from-sky-500/30 via-blue-500/20 to-violet-600/30',
     description:
-      'Built a responsive weather dashboard with a Java and Spring Boot backend, interactive forecasts, maps, location search, and weather data from Open-Meteo with optional OpenWeatherMap support.',
+      'Built and deployed an installable weather app for desktop and mobile using Java 17 and Spring Boot. It provides live weather, forecasts, air quality, interactive maps, and official alerts.',
     features: [
-      'Real-time weather information',
-      'Weather data parsing',
-      'Error handling',
-      'Responsive interface',
+      'Installable PWA with app icon and offline screen',
+      'Live weather, 7-day forecasts, rain probability and AQI',
+      'City and neighbourhood search with GPS and animated maps',
+      'Nearby cities and official NDMA / NWS weather warnings',
+      'Opt-in browser notifications while the app is open',
     ],
     tech: [
       'Java 17',
@@ -76,6 +78,9 @@ export const projects = [
       'HTML5',
       'CSS3',
       'JavaScript',
+      'PWA',
+      'Service Worker',
+      'Notifications API',
       'Open-Meteo',
       'OpenWeatherMap',
       'Leaflet.js',
@@ -83,7 +88,7 @@ export const projects = [
       'Geolocation API',
       'GeoNames',
     ],
-    github: 'https://github.com/Venkatesh-8106/weather-report.git',
+    github: 'https://github.com/Venkatesh-8106/weather-report',
     demo: 'https://atmosvanta.vercel.app/',
   },
 ]
