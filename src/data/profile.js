@@ -7,7 +7,7 @@ export const profile = {
   phone: '+91 8106916455',
   location: 'Andhra Pradesh, India',
   github: 'https://github.com/Venkatesh-8106/',
-  linkedin: 'https://www.linkedin.com/in/venkatesh-kadiyala-9a91b6252/',
+  linkedin: 'https://www.linkedin.com/in/mani-naga-venkatesh-kadiyala-9a91b6252/',
   resume: '/resume.pdf',
   photo: '/profile.jpg',
   intro:

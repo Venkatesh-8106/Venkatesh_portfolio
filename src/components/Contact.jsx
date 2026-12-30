@@ -29,7 +29,7 @@ const contactItems = [
   { icon: Phone, label: 'Phone', value: profile.phone, href: `tel:${profile.phone.replace(/\s/g, '')}` },
   { icon: MapPin, label: 'Location', value: profile.location },
   { icon: FaGithub, label: 'GitHub', value: 'github.com/Venkatesh-8106', href: profile.github, external: true },
-  { icon: FaLinkedinIn, label: 'LinkedIn', value: 'linkedin.com/in/venkatesh-kadiyala', href: profile.linkedin, external: true },
+  { icon: FaLinkedinIn, label: 'LinkedIn', value: 'linkedin.com/in/mani-naga-venkatesh-kadiyala-9a91b6252/', href: profile.linkedin, external: true },
 ]
 
 const contactListVariants = {
